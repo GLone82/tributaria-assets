@@ -5,7 +5,7 @@
     <link>https://www.instagram.com/tributaria.info/</link>
     <description>TributarIA è il notiziario settimanale sulla giurisprudenza tributaria: ogni settimana, in cinque minuti, le pronunce più rilevanti della Sezione Tributaria e delle Sezioni Unite della Cassazione. La questione decisa, il principio di diritto e le ricadute pratiche per avvocati, commercialisti e contribuenti. Contenuti elaborati con l'ausilio dell'intelligenza artificiale dai testi ufficiali delle sentenze. Contenuto divulgativo: non costituisce consulenza professionale.</description>
     <language>it</language>
-    <lastBuildDate>Sat, 12 Dec 2026 18:06:19 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 18:20:26 +0000</lastBuildDate>
     <atom:link href="https://glone82.github.io/tributaria-assets/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>TributarIA</itunes:author>
     <itunes:owner>
@@ -16,6 +16,18 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Prassi · Ep. 1 — Fusione inversa senza limiti al riporto, IVA sulla colocation e DURF più ampio</title>
+      <description>La settimana di prassi dell'Agenzia delle Entrate: l'interpello n. 172/2026 esclude le limitazioni ex art. 172 TUIR nella fusione inversa con veicolo non indebitato; l'interpello n. 175/2026 qualifica la colocation con private cage come servizio immobiliare imponibile ad aliquota ordinaria; l'interpello n. 174/2026 amplia i versamenti computabili per il DURF; la consulenza giuridica n. 9/2026 conferma l'esonero del cessionario d'azienda anche dopo la risoluzione della transazione fiscale. In coda, la rassegna degli altri documenti. Contenuto divulgativo: non costituisce consulenza professionale.</description>
+      <enclosure url="https://glone82.github.io/tributaria-assets/podcast/prassi_episodio_01.mp3" length="1885248" type="audio/mpeg"/>
+      <guid isPermaLink="false">tributaria-prassi-1</guid>
+      <pubDate>Sat, 12 Dec 2026 18:20:26 +0000</pubDate>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>1</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://glone82.github.io/tributaria-assets/podcast/prassi_episodio_01.png"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ep. 15 — Notifiche PEC fuori elenco, prescrizione degli accessori e giurisdizione AGCOM</title>
       <description>In questa puntata di TributarIA analizziamo tre pronunce chiave della Cassazione: l'ordinanza n. 27516/2026 sulla validità della notifica PEC da indirizzo istituzionale non presente nei pubblici elenchi; la n. 26338/2026 sulla prescrizione quinquennale di sanzioni e interessi, autonoma rispetto al decennio del credito principale; le Sezioni Unite n. 29466/2026 sulla giurisdizione amministrativa per le delibere generali AGCOM in materia contributiva. In chiusura, rapida rassegna su CUP, CONAI e nuovi documenti in appello. Questo podcast ha finalità divulgative e non costituisce consulenza professionale.</description>
