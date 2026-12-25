@@ -5,7 +5,7 @@
     <link>https://www.instagram.com/tributaria.info/</link>
     <description>TributarIA è il notiziario settimanale sulla giurisprudenza tributaria: ogni settimana, in cinque minuti, le pronunce più rilevanti della Sezione Tributaria e delle Sezioni Unite della Cassazione. La questione decisa, il principio di diritto e le ricadute pratiche per avvocati, commercialisti e contribuenti. Contenuti elaborati con l'ausilio dell'intelligenza artificiale dai testi ufficiali delle sentenze. Contenuto divulgativo: non costituisce consulenza professionale.</description>
     <language>it</language>
-    <lastBuildDate>Tue, 22 Dec 2026 11:05:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 11:05:12 +0000</lastBuildDate>
     <atom:link href="https://glone82.github.io/tributaria-assets/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>TributarIA</itunes:author>
     <itunes:owner>
@@ -16,6 +16,18 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Ep. 17 — Tenuità del fatto, confisca per l'intero e onere della prova IRAP sul Fisco</title>
+      <description>Tre pronunce chiave per tributaristi e commercialisti. Cass. pen., sez. 3, n. 43256/2026: struttura bifasica del 131-bis e preclusione per comportamento abituale nei reati tributari. Cass. pen., sez. 4, n. 43300/2026: confisca per equivalente per l'intero sull'amministratore quando il profitto è un risparmio di spesa unitario. Cass., sez. 5, n. 32118/2026: in caso di avviso di accertamento IRAP, l'autonoma organizzazione va provata dal Fisco. In chiusura, le Sezioni Unite sui conguagli consortili e altre pronunce della settimana. Questo podcast ha finalità divulgative e non costituisce consulenza professionale.</description>
+      <enclosure url="https://glone82.github.io/tributaria-assets/podcast/episodio_17.mp3" length="2045232" type="audio/mpeg"/>
+      <guid isPermaLink="false">tributaria-sentenze-17</guid>
+      <pubDate>Fri, 25 Dec 2026 11:05:12 +0000</pubDate>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>17</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://glone82.github.io/tributaria-assets/podcast/episodio_17.png"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Prassi · Ep. 3 — Terreni donati e rivalutazione, crediti beni strumentali ripristinati, tax free e OSS: la prassi della settimana</title>
       <description>La settimana di prassi dell'Agenzia delle Entrate: interpello n. 256/2026 su costo fiscale dei terreni edificabili donati e rivalutazione ex art. 7, l. 448/2001; n. 254/2026 sul ripristino dei crediti beni strumentali dopo adesione al PVC; n. 253/2026 sul rimborso IVA tax free con validazione doganale tardiva; n. 251/2026 sull'emendabilità degli errori tra regime OSS e dichiarazione nazionale. In coda, rassegna degli interpelli nn. 255, 252, 250, 249 e 248 del 2026. Questo podcast ha finalità divulgative e non costituisce consulenza professionale.</description>
