@@ -5,7 +5,7 @@
     <link>https://www.instagram.com/tributaria.info/</link>
     <description>TributarIA è il notiziario settimanale sulla giurisprudenza tributaria: ogni settimana, in cinque minuti, le pronunce più rilevanti della Sezione Tributaria e delle Sezioni Unite della Cassazione. La questione decisa, il principio di diritto e le ricadute pratiche per avvocati, commercialisti e contribuenti. Contenuti elaborati con l'ausilio dell'intelligenza artificiale dai testi ufficiali delle sentenze. Contenuto divulgativo: non costituisce consulenza professionale.</description>
     <language>it</language>
-    <lastBuildDate>Fri, 25 Dec 2026 11:05:12 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 11:05:16 +0000</lastBuildDate>
     <atom:link href="https://glone82.github.io/tributaria-assets/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>TributarIA</itunes:author>
     <itunes:owner>
@@ -16,6 +16,18 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Prassi · Ep. 4 — Avviamento negativo IAS, patto di famiglia e IVA di gruppo post scissione</title>
+      <description>La Circolare n. 10/2026 spiega la tassazione in cinque quote dell'utile da buon affare per i soggetti IAS (art. 86, comma 5-ter, TUIR), superando le risposte 538/2021 e 218/2025. L'Interpello n. 257/2026 nega l'esenzione del patto di famiglia quando l'unica azienda è concessa in affitto. L'Interpello n. 259/2026 chiarisce la successione nella liquidazione IVA di gruppo dopo la scissione; cenno all'Interpello n. 258/2026 su CU e forfettari sanitari. Questo podcast ha finalità divulgative e non costituisce consulenza professionale.</description>
+      <enclosure url="https://glone82.github.io/tributaria-assets/podcast/prassi_episodio_04.mp3" length="2011248" type="audio/mpeg"/>
+      <guid isPermaLink="false">tributaria-prassi-4</guid>
+      <pubDate>Tue, 29 Dec 2026 11:05:16 +0000</pubDate>
+      <itunes:season>2</itunes:season>
+      <itunes:episode>4</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://glone82.github.io/tributaria-assets/podcast/prassi_episodio_04.png"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Ep. 17 — Tenuità del fatto, confisca per l'intero e onere della prova IRAP sul Fisco</title>
       <description>Tre pronunce chiave per tributaristi e commercialisti. Cass. pen., sez. 3, n. 43256/2026: struttura bifasica del 131-bis e preclusione per comportamento abituale nei reati tributari. Cass. pen., sez. 4, n. 43300/2026: confisca per equivalente per l'intero sull'amministratore quando il profitto è un risparmio di spesa unitario. Cass., sez. 5, n. 32118/2026: in caso di avviso di accertamento IRAP, l'autonoma organizzazione va provata dal Fisco. In chiusura, le Sezioni Unite sui conguagli consortili e altre pronunce della settimana. Questo podcast ha finalità divulgative e non costituisce consulenza professionale.</description>
