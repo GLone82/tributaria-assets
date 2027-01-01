@@ -5,7 +5,7 @@
     <link>https://www.instagram.com/tributaria.info/</link>
     <description>TributarIA è il notiziario settimanale sulla giurisprudenza tributaria: ogni settimana, in cinque minuti, le pronunce più rilevanti della Sezione Tributaria e delle Sezioni Unite della Cassazione. La questione decisa, il principio di diritto e le ricadute pratiche per avvocati, commercialisti e contribuenti. Contenuti elaborati con l'ausilio dell'intelligenza artificiale dai testi ufficiali delle sentenze. Contenuto divulgativo: non costituisce consulenza professionale.</description>
     <language>it</language>
-    <lastBuildDate>Tue, 29 Dec 2026 11:05:16 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:05:49 +0000</lastBuildDate>
     <atom:link href="https://glone82.github.io/tributaria-assets/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>TributarIA</itunes:author>
     <itunes:owner>
@@ -16,6 +16,18 @@
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Ep. 18 — Fatture false in reverse charge, cessionario d'azienda e sequestro per omessa IVA</title>
+      <description>In questa puntata di TributarIA: Cass. pen., sez. 3, n. 45801/2026, sul dolo specifico nell'uso di fatture per operazioni soggettivamente inesistenti anche in regime di reverse charge; Sezioni Unite, n. 32634/2026, sulla giurisdizione tributaria per l'accertamento negativo della responsabilità solidale del cessionario di ramo d'azienda; Cass. pen., sez. 4, n. 44712/2026, sul periculum in mora nel sequestro preventivo per omesso versamento IVA. In chiusura, rapida rassegna delle altre pronunce della settimana. Questo podcast ha finalità divulgative e non costituisce consulenza professionale.</description>
+      <enclosure url="https://glone82.github.io/tributaria-assets/podcast/episodio_18.mp3" length="1990512" type="audio/mpeg"/>
+      <guid isPermaLink="false">tributaria-sentenze-18</guid>
+      <pubDate>Fri, 01 Jan 2027 11:05:49 +0000</pubDate>
+      <itunes:season>1</itunes:season>
+      <itunes:episode>18</itunes:episode>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:image href="https://glone82.github.io/tributaria-assets/podcast/episodio_18.png"/>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Prassi · Ep. 4 — Avviamento negativo IAS, patto di famiglia e IVA di gruppo post scissione</title>
       <description>La Circolare n. 10/2026 spiega la tassazione in cinque quote dell'utile da buon affare per i soggetti IAS (art. 86, comma 5-ter, TUIR), superando le risposte 538/2021 e 218/2025. L'Interpello n. 257/2026 nega l'esenzione del patto di famiglia quando l'unica azienda è concessa in affitto. L'Interpello n. 259/2026 chiarisce la successione nella liquidazione IVA di gruppo dopo la scissione; cenno all'Interpello n. 258/2026 su CU e forfettari sanitari. Questo podcast ha finalità divulgative e non costituisce consulenza professionale.</description>
